@@ -1,0 +1,333 @@
+
+/* Estilos generales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff5f6;
+    color: #333;
+    padding: 25px;
+}
+
+.contenedor {
+    max-width: 850px;
+    margin: auto;
+}
+
+/* Encabezado */
+.encabezado {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.encabezado h1 {
+    color: #000000;
+    margin: 10px 0;
+}
+
+.etiqueta {
+    color: #000000;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.subtitulo {
+    color: #777;
+}
+
+.icono-encabezado {
+    font-size: 35px;
+    color: #000000;
+}
+
+/* Sección de historias */
+.seccion-historias {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.titulo-seccion {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.titulo-seccion p {
+    color: #888;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.contador {
+    color: #000000      ;
+    font-size: 13px;
+}
+
+.lista-historias {
+    display: flex;
+    gap: 18px;
+    overflow-x: auto;
+}
+
+.boton-agregar,
+.boton-historia {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    min-width: 70px;
+}
+
+.circulo-agregar,
+.miniatura-historia {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+}
+
+.circulo-agregar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #b4b4b4;
+    color: #000000;
+    border: 2px dashed #000000;
+    font-size: 30px;
+}
+
+.miniatura-historia {
+    padding: 3px;
+    border: 2px solid #000000;
+}
+
+.miniatura-historia img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.texto-historia {
+    font-size: 12px;
+}
+
+.mensaje {
+    margin-top: 15px;
+    color: #777;
+    font-size: 13px;
+}
+
+.mensaje.error {
+    color: red;
+}
+
+.mensaje.exito {
+    color: green;
+}
+
+/* Información */
+.informacion {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: #a0a0a0;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 12px;
+}
+
+.informacion-icono {
+    background-color: #000000;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.informacion h2 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.informacion p {
+    color: #777;
+    font-size: 13px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    color: #888;
+    font-size: 12px;
+
+}
+
+/* Visor de historias */
+.visor {
+    position: fixed;
+    inset: 0;
+    background-color: #222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    z-index: 10;
+}
+
+.visor[hidden] {
+    display: none;
+}
+
+.visor-contenido {
+    position: relative;
+    width: 100%;
+    max-width: 420px;
+    height: 90vh;
+    background-color: black;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* Barras de progreso */
+.barras-progreso {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    right: 10px;
+    display: flex;
+    gap: 5px;
+    z-index: 2;
+}
+
+.barra-progreso {
+    flex: 1;
+    height: 3px;
+    background-color: #777;
+}
+
+.barra-progreso span {
+    display: block;
+    height: 100%;
+    width: 0;
+    background-color: white;
+}
+
+/* Encabezado del visor */
+.visor-encabezado {
+    position: absolute;
+    top: 25px;
+    left: 12px;
+    right: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    z-index: 2;
+}
+
+.visor-usuario {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.avatar-visor {
+    background-color: #000000;
+    padding: 10px;
+    border-radius: 50%;
+}
+
+.visor-usuario strong,
+.visor-usuario span {
+    display: block;
+    font-size: 12px;
+}
+
+.boton-cerrar {
+    color: white;
+    background: none;
+    border: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* Imagen de la historia */
+.visor-imagen {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.visor-imagen img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.zona-navegacion {
+    position: absolute;
+    top: 0;
+    height: 100%;
+    width: 30%;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.zona-anterior {
+    left: 0;
+}
+
+.zona-siguiente {
+    right: 0;
+}
+
+.ayuda-visor {
+    position: absolute;
+    bottom: 10px;
+    width: 100%;
+    color: white;
+    text-align: center;
+    font-size: 11px;
+}
+
+/* Adaptación para celulares */
+@media (max-width: 600px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .encabezado h1 {
+        font-size: 25px;
+    }
+
+    .subtitulo {
+        font-size: 13px;
+    }
+
+    .seccion-historias {
+        padding: 15px;
+    }
+
+    .visor {
+        padding: 0;
+    }
+
+    .visor-contenido {
+        height: 100vh;
+        max-width: 100%;
+        border-radius: 0;
+    }
+}

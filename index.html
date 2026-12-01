@@ -1,0 +1,239 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fff8f7">
+
+    <title>Historias | Proyecto 24</title>
+
+    <!-- Conectamos los estilos CSS -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <!-- Contenedor principal -->
+    <main class="contenedor">
+
+        <!-- Encabezado -->
+        <header class="encabezado">
+
+            <div>
+                <p class="etiqueta">PROYECTO 24</p>
+
+                <h1>
+                    Historias <span aria-hidden="true">✦</span>
+                </h1>
+
+                <p class="subtitulo">
+                    Comparte momentos que desaparecen después de 24 horas.
+                </p>
+            </div>
+
+            <div class="icono-encabezado" aria-hidden="true">
+                ◷
+            </div>
+
+        </header>
+
+
+        <!-- Sección de historias -->
+        <section class="seccion-historias" aria-labelledby="titulo-historias">
+
+            <div class="titulo-seccion">
+
+                <div>
+                    <h2 id="titulo-historias">Tus historias</h2>
+
+                    <p>Presiona una historia para verla.</p>
+                </div>
+
+                <span id="contadorHistorias" class="contador">
+                    0 historias
+                </span>
+
+            </div>
+
+
+            <!-- Lista donde aparecerán las historias -->
+            <div class="lista-historias" id="listaHistorias">
+
+                <!-- Botón para agregar una historia -->
+                <button
+                    class="boton-agregar"
+                    id="btnAgregar"
+                    type="button"
+                    aria-label="Agregar una historia"
+                >
+
+                    <span class="circulo-agregar">
+                        <span aria-hidden="true">+</span>
+                    </span>
+
+                    <span class="texto-historia">
+                        Tu historia
+                    </span>
+
+                </button>
+
+            </div>
+
+
+            <!-- Selector de imágenes -->
+            <input
+                type="file"
+                id="selectorImagen"
+                accept="image/*"
+                hidden
+            >
+
+
+            <!-- Mensajes para el usuario -->
+            <p
+                id="mensaje"
+                class="mensaje"
+                role="status"
+                aria-live="polite"
+            >
+                Todavía no tienes historias. ¡Agrega tu primera imagen!
+            </p>
+
+        </section>
+
+
+        <!-- Información sobre la duración -->
+        <section class="informacion">
+
+            <div class="informacion-icono" aria-hidden="true">
+                24h
+            </div>
+
+            <div>
+
+                <h2>Momentos que duran un día</h2>
+
+                <p>
+                    Tus historias se guardan en este navegador
+                    y se eliminan cuando cumplen 24 horas.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Pie de página -->
+        <footer>
+
+            <p>Proyecto 24 · Historias de 24 horas</p>
+
+        </footer>
+
+    </main>
+
+
+    <!-- Visor de historias -->
+    <section
+        class="visor"
+        id="visor"
+        aria-label="Visor de historias"
+        aria-hidden="true"
+        hidden
+    >
+
+        <div class="visor-contenido">
+
+            <!-- Barras de progreso -->
+            <div
+                class="barras-progreso"
+                id="barrasProgreso"
+            ></div>
+
+
+            <!-- Encabezado del visor -->
+            <div class="visor-encabezado">
+
+                <div class="visor-usuario">
+
+                    <div class="avatar-visor" aria-hidden="true">
+                        H
+                    </div>
+
+                    <div>
+
+                        <strong>Mi historia</strong>
+
+                        <span id="fechaHistoria">
+                            Ahora
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Botón para cerrar -->
+                <button
+                    class="boton-cerrar"
+                    id="btnCerrar"
+                    type="button"
+                    aria-label="Cerrar historia"
+                >
+                    ×
+                </button>
+
+            </div>
+
+
+            <!-- Imagen de la historia -->
+            <div
+                class="visor-imagen"
+                id="zonaDeslizar"
+            >
+
+                <img
+                    id="imagenHistoria"
+                    src=""
+                    alt="Historia publicada"
+                >
+
+
+                <!-- Botón para historia anterior -->
+                <button
+                    class="zona-navegacion zona-anterior"
+                    id="btnAnterior"
+                    type="button"
+                    aria-label="Ver historia anterior"
+                ></button>
+
+
+                <!-- Botón para historia siguiente -->
+                <button
+                    class="zona-navegacion zona-siguiente"
+                    id="btnSiguiente"
+                    type="button"
+                    aria-label="Ver historia siguiente"
+                ></button>
+
+            </div>
+
+
+            <!-- Ayuda de navegación -->
+            <p class="ayuda-visor">
+                Toca los lados o desliza para cambiar de historia
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Conectamos JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
